@@ -1,0 +1,20 @@
+export const EPOCH = '2026-10-22';
+export const CYCLE = ['early','early','middle','middle','night','night','rest','rest'];
+export const SHIFTS = {early:{name:'早班',time:'08:00–16:00',short:'早',color:'#6eaaa1'},middle:{name:'中班',time:'16:00–次日 00:00',short:'中',color:'#b7915f'},night:{name:'夜班',time:'次日 00:00–08:00',short:'夜',color:'#8a83b7'},rest:{name:'休息',time:'休息日',short:'休',color:'#9aa6ac'}};
+const names=[['陈远舟','周明川','李承安','林知夏'],['赵启明','何建平','王景行','苏晓宁'],['刘文博','徐志诚','杨致远','许清禾'],['张守正','孙立恒','马嘉言','沈书瑶']];
+const expiry=[['2027-08-18','2027-03-12','2026-11-09','2027-06-25'],['2027-12-20','2027-04-16','2027-09-05','2026-10-29'],['2027-07-21','2027-02-18','2026-12-06','2027-05-11'],['2027-10-13','2027-01-19','2027-08-08','2027-11-23']];
+const roles=[{key:'leader',name:'值班长',task:'值班室值守'},{key:'monitor',name:'操作监护人',task:'值班室待命'},{key:'operator',name:'停送电操作人',task:'值班室待命'},{key:'inspector',name:'巡检员',task:'常规巡视示意'}];
+export const TEAMS=['甲','乙','丙','丁'].map((name,i)=>({id:['A','B','C','D'][i],name:name+'班',offset:i*2,color:['#1e796f','#af8252','#7472ae','#567fa1'][i]}));
+export const STAFF=TEAMS.flatMap((t,i)=>names[i].map((name,j)=>({id:`${t.id}${j+1}`,name,team:t.id,role:roles[j].key,roleName:roles[j].name,task:roles[j].task,certificate:'高压电工作业',certificateNumber:`DEMO-HV-${t.id}${j+1}`,issued:expiry[i][j].replace(/^202[67]/,x=>String(Number(x)-6)),expires:expiry[i][j],authorized:['高压配电','拉晶配电','动力配电','下级动力柜'],fictional:true})));
+export function dayNumber(date){return Date.parse(date+'T00:00:00Z')/86400000;}
+export function addDays(date,n){return new Date((dayNumber(date)+n)*86400000).toISOString().slice(0,10);}
+export function daysUntil(expires,today){return Math.round(dayNumber(expires)-dayNumber(today));}
+export function certStatus(p,date){const days=daysUntil(p.expires,date);if(!p.issued||!Number.isFinite(days))return {days:null,valid:false,label:'证件待录入',level:'pending'};const pending=p.issued>date;return {days,valid:Number.isFinite(days)&&days>=0&&!pending,label:pending?'尚未生效':days<0?`已过期 ${-days} 天`:days===0?'今日到期':`剩余 ${days} 天`,level:pending?'pending':days<0?'expired':days<=30?'urgent':days<=90?'soon':'valid'};}
+export function shiftFor(team,date){return CYCLE[((Math.round(dayNumber(date)-dayNumber(EPOCH))+team.offset)%8+8)%8];}
+export function shanghaiParts(date=new Date()){const parts=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).formatToParts(date);const o=Object.fromEntries(parts.map(x=>[x.type,x.value]));return {date:`${o.year}-${o.month}-${o.day}`,time:`${o.hour}:${o.minute}`,seconds:o.second,hour:Number(o.hour)};}
+export function rosterContext(date,time){const h=Number(time.slice(0,2));const rosterDate=h<8?addDays(date,-1):date;const slot=h<8?'night':h<16?'early':'middle';const team=TEAMS.find(t=>shiftFor(t,rosterDate)===slot);return {date,time,rosterDate,slot,team,people:STAFF.filter(p=>p.team===team.id)};}
+export function shiftWindow(date,slot){if(slot==='rest')return null;const next=addDays(date,1);return slot==='early'?{start:date+'T08:00:00+08:00',end:date+'T16:00:00+08:00'}:slot==='middle'?{start:date+'T16:00:00+08:00',end:next+'T00:00:00+08:00'}:{start:next+'T00:00:00+08:00',end:next+'T08:00:00+08:00'};}
+export function nextShift(c){const date=c.slot==='early'?c.date:c.slot==='middle'?addDays(c.date,1):c.date;const time=c.slot==='early'?'16:00':c.slot==='middle'?'00:00':'08:00';return {date,time};}
+export function canAssign(p,date){return certStatus(p,date).valid && p.authorized.length>0;}
+export function eligiblePair(context){const operator=context.people.find(p=>p.role==='operator');const monitor=context.people.find(p=>p.role==='monitor');return Boolean(operator&&monitor&&operator.id!==monitor.id&&canAssign(operator,context.date)&&canAssign(monitor,context.date));}
+export function escapeHtml(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}

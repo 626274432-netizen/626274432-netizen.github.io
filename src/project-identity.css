@@ -1,0 +1,25 @@
+.product-name{font-size:20px;font-weight:650;letter-spacing:.5px;flex-shrink:0}
+.platform-brand{font-size:23px;letter-spacing:.5px}
+.platform-header small{font-weight:400}
+.project-heading,.page-heading.project-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;flex-wrap:wrap;margin:30px 0 20px}
+.project-heading-copy{flex:1 1 600px;min-width:0}
+.project-title,.platform .project-title{font-size:clamp(28px,2.7vw,42px);line-height:1.4;font-weight:650;letter-spacing:.5px;overflow-wrap:anywhere;text-wrap:balance;margin:0;color:#24483b}
+.project-heading .eyebrow{font-size:11px;color:#768d80;letter-spacing:2px;margin-bottom:9px}
+.project-heading-copy>p:last-child{font-size:12px;color:#7d9084;line-height:1.8;margin-top:10px}
+.project-heading-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-top:30px}
+.project-rename{display:inline-flex;align-items:center;gap:7px;border:1px solid #bfd0c5;border-radius:6px;padding:10px 14px;background:#fff;color:#426d57;font-size:12px;white-space:nowrap}
+.project-rename:hover{background:#eaf2e9;border-color:#8cad96}
+.project-heading .heading-actions{flex-wrap:wrap;justify-content:flex-end;align-self:flex-start;padding-top:31px}
+.project-name-dialog{width:580px;padding:28px}
+.project-name-dialog h2{font-size:22px}
+.project-name-dialog .dialog-head{gap:16px}
+.project-dialog-close{font-size:25px;padding:2px 8px;color:#7a8b81}
+.project-name-dialog label{display:block;margin:23px 0 9px;font-size:13px}
+.project-name-dialog input{font-size:16px;padding:13px 12px;line-height:1.5}
+.project-name-help{font-size:12px;color:#75897b;line-height:1.8;margin-top:10px}
+.project-name-error{color:#a14e3d;font-size:12px;line-height:1.7;margin-top:10px;min-height:20px}
+.platform .upload-card input#project-name{font-size:14px;line-height:1.5}
+.platform #detail-panel h2[data-project-name]{overflow-wrap:anywhere}
+@media(max-width:1100px){.project-heading-copy{flex-basis:100%}.project-heading-actions,.project-heading .heading-actions{padding-top:0}.project-heading .heading-actions{align-self:auto}.project-heading{gap:14px}}
+@media(max-width:700px){.platform-header{flex-wrap:wrap;gap:14px}.platform-brand{font-size:21px}.platform-header small{font-size:9px;letter-spacing:1px}.product-name{font-size:15px}.project-title,.platform .project-title{font-size:28px;line-height:1.5;letter-spacing:0}.project-heading,.page-heading.project-heading{margin:20px 0;gap:13px}.project-heading-copy{flex-basis:auto;width:100%}.project-heading .heading-actions{align-self:flex-start;margin-top:0}.project-name-dialog{padding:22px}.project-name-dialog input{font-size:16px}.project-rename{font-size:12px;padding:9px 12px}}
+@media(max-width:380px){.topbar{flex-wrap:wrap;height:auto;min-height:76px;padding-top:12px;padding-bottom:12px}.product-name{font-size:16px}.project-title,.platform .project-title{font-size:26px}}

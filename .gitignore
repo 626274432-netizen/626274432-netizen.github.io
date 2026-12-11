@@ -1,0 +1,14 @@
+node_modules
+dist/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+backups/
+outputs/
+/*.png
+*.pem
+*.key
+*.p12
+*.pfx
