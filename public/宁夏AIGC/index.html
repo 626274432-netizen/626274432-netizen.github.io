@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f8f9f5" />
+    <meta
+      name="description"
+      content="浏览六个公开交互演示，在线体验工业运维、企业管理、教育教学与影像创作项目。"
+    />
+    <title>宁夏AIGC</title>
+    <link rel="canonical" href="https://626274432-netizen.github.io/宁夏AIGC/" />
+    <meta property="og:title" content="宁夏AIGC" />
+    <meta property="og:site_name" content="宁夏AIGC" />
+    <meta name="twitter:title" content="宁夏AIGC" />
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="gallery.js" defer></script>
+  </head>
+  <body>
+    <a href="#projects" class="skip">跳至项目列表</a>
+    <header>
+      <div class="container topbar">
+        <a href="#top" class="brand"
+          ><span class="mark" aria-hidden="true"
+            ><i></i><i></i><i></i><i></i></span
+          >宁夏AIGC</a
+        >
+        <nav aria-label="主导航">
+          <a class="nav-list" href="#projects">项目目录</a
+          ><a
+            class="repo"
+            href="https://github.com/626274432-netizen/626274432-netizen.github.io/tree/main/public/宁夏AIGC"
+            target="_blank"
+            rel="noopener"
+            >GitHub
+            <svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+              <path d="M5 16 16 5M5 5h11v11" /></svg
+          ></a>
+        </nav>
+      </div>
+    </header>
+    <main id="top">
+      <section class="container hero" aria-labelledby="hero-title">
+        <div class="hero-text">
+          <p class="eyebrow"><span></span> INTERACTIVE PROJECT GALLERY</p>
+          <h1 id="hero-title">宁夏<br /><em>AIGC</em></h1>
+          <p class="lead">
+            从三维配电室到 AI 教室，走进六个可以亲手操作的项目现场。
+          </p>
+          <a class="primary" href="#projects"
+            >浏览全部项目
+            <svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+              <path d="M10 3v14m-5-5 5 5 5-5" /></svg
+          ></a>
+        </div>
+        <div class="feature">
+          <div class="stage">
+            <div class="stage-info">
+              <span><i></i> 界面预览</span><span id="count">01 / 06</span>
+            </div>
+            <a
+              id="feature-link"
+              class="window"
+              href="https://626274432-netizen.github.io/"
+              target="_blank"
+              rel="noopener"
+              aria-label="打开牛牛电气系统演示"
+              ><div class="window-bar">
+                <span></span><span></span><span></span><i></i>
+              </div>
+              <img
+                id="hero-image"
+                src="assets/electrical.webp"
+                alt="牛牛电气系统界面预览"
+                width="1280"
+                height="720"
+                fetchpriority="high"
+            /></a>
+          </div>
+          <div class="feature-footer">
+            <div aria-live="polite">
+              <span class="preview-tag" id="feature-cat">工业运维</span
+              ><strong id="feature-name">牛牛电气系统</strong>
+            </div>
+            <div class="steppers" hidden>
+              <button id="prev" aria-label="上一个项目">
+                <svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+                  <path d="m12 4-6 6 6 6" />
+                </svg></button
+              ><button id="next" aria-label="下一个项目">
+                <svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+                  <path d="m8 4 6 6-6 6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="projects" class="catalog" aria-labelledby="catalog-title">
+        <div class="container">
+          <div class="section-top">
+            <div>
+              <p class="eyebrow"><span></span> PROJECT INDEX</p>
+              <h2 id="catalog-title">项目目录<sup>06</sup></h2>
+            </div>
+            <div
+              class="filters"
+              role="group"
+              aria-label="按应用场景筛选"
+              hidden
+            >
+              <button aria-pressed="true">全部</button
+              ><button aria-pressed="false">工业运维</button
+              ><button aria-pressed="false">企业管理</button
+              ><button aria-pressed="false">教育教学</button
+              ><button aria-pressed="false">影像创作</button>
+            </div>
+          </div>
+          <div class="grid">
+            <article
+              class="card"
+              id="electrical"
+              data-category="工业运维"
+              data-name="牛牛电气系统"
+            >
+              <button
+                class="thumb"
+                data-preview
+                aria-label="放大牛牛电气系统的界面截图"
+              >
+                <img
+                  src="assets/electrical.webp"
+                  alt="牛牛电气系统 · 配电室与设备看板"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                />
+                <span class="zoom"
+                  ><svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+                    <path d="M7 3H3v4m10-4h4v4M3 13v4h4m10-4v4h-4" /></svg
+                ></span>
+              </button>
+              <div class="card-body">
+                <div class="metadata">
+                  <span class="color-dot"></span>工业运维<span
+                    class="rule"
+                  ></span
+                  >电气工作站
+                </div>
+                <h3>牛牛电气系统</h3>
+                <p class="description">
+                  走进三维配电室，定位柜体与回路，在设备台账中核对开关明细和模拟运行指标。
+                </p>
+                <div class="card-bottom">
+                  <a
+                    class="demo-link"
+                    href="https://626274432-netizen.github.io/"
+                    target="_blank"
+                    rel="noopener"
+                    >打开演示
+                    <svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+                      <path d="M5 16 16 5M5 5h11v11" /></svg
+                  ></a>
+                  <div class="address">
+                    <a
+                      href="https://626274432-netizen.github.io/"
+                      target="_blank"
+                      rel="noopener"
+                      aria-label="牛牛电气系统完整网址"
+                      >https://626274432-netizen.github.io/</a
+                    >
+                    <button
+                      class="copy"
+                      type="button"
+                      aria-label="复制牛牛电气系统的网址"
+                      title="复制网址"
+                      hidden
+                    >
+                      <svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+                        <rect x="7" y="7" width="10" height="11" rx="2" />
+                        <path d="M12 4V3H3v10h1" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article
+              class="card"
+              id="finance"
+              data-category="企业管理"
+              data-name="一方财务系统"
+            >
+              <button
+                class="thumb"
+                data-preview
+                aria-label="放大一方财务系统的界面截图"
+              >
+                <img
+                  src="assets/finance.webp"
+                  alt="一方财务系统 · 财务业务办理界面"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                />
+                <span class="zoom"
+                  ><svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+                    <path d="M7 3H3v4m10-4h4v4M3 13v4h4m10-4v4h-4" /></svg
+                ></span>
+              </button>
+              <div class="card-body">
+                <div class="metadata">
+                  <span class="color-dot"></span>企业管理<span
+                    class="rule"
+                  ></span
+                  >财务工作台
+                </div>
+                <h3>一方财务系统</h3>
+                <p class="description">
+                  用一笔虚构业务走过建单、认领、审核和归档，切换岗位查看每一步由谁办理。
+                </p>
+                <div class="card-bottom">
+                  <a
+                    class="demo-link"
+                    href="https://626274432-netizen.github.io/yifang-finance/"
+                    target="_blank"
+                    rel="noopener"
+                    >打开演示
+                    <svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+                      <path d="M5 16 16 5M5 5h11v11" /></svg
+                  ></a>
+                  <div class="address">
+                    <a
+                      href="https://626274432-netizen.github.io/yifang-finance/"
+                      target="_blank"
+                      rel="noopener"
+                      aria-label="一方财务系统完整网址"
+                      >https://626274432-netizen.github.io/yifang-finance/</a
+                    >
+                    <button
+                      class="copy"
+                      type="button"
+                      aria-label="复制一方财务系统的网址"
+                      title="复制网址"
+                      hidden
+                    >
+                      <svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+                        <rect x="7" y="7" width="10" height="11" rx="2" />
+                        <path d="M12 4V3H3v10h1" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article
+              class="card"
+              id="safety"
+              data-category="工业运维"
+              data-name="蒙小智系统"
+            >
+              <button
+                class="thumb"
+                data-preview
+                aria-label="放大蒙小智系统的界面截图"
+              >
+                <img
+                  src="assets/safety.webp"
+                  alt="蒙小智系统 · 企业安全管理界面"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                />
+                <span class="zoom"
+                  ><svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+                    <path d="M7 3H3v4m10-4h4v4M3 13v4h4m10-4v4h-4" /></svg
+                ></span>
+              </button>
+              <div class="card-body">
+                <div class="metadata">
+                  <span class="color-dot"></span>工业运维<span
+                    class="rule"
+                  ></span
+                  >安全总监工作台
+                </div>
+                <h3>蒙小智系统</h3>
+                <p class="description">
+                  在企业沙盘与合规图谱之间切换，沿着虚构样本中的人员、作业和资料关系查看履职记录。
+                </p>
+                <div class="card-bottom">
+                  <a
+                    class="demo-link"
+                    href="https://626274432-netizen.github.io/mengxiaozhi-safety/"
+                    target="_blank"
+                    rel="noopener"
+                    >打开演示
+                    <svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+                      <path d="M5 16 16 5M5 5h11v11" /></svg
+                  ></a>
+                  <div class="address">
+                    <a
+                      href="https://626274432-netizen.github.io/mengxiaozhi-safety/"
+                      target="_blank"
+                      rel="noopener"
+                      aria-label="蒙小智系统完整网址"
+                      >https://626274432-netizen.github.io/mengxiaozhi-safety/</a
+                    >
+                    <button
+                      class="copy"
+                      type="button"
+                      aria-label="复制蒙小智系统的网址"
+                      title="复制网址"
+                      hidden
+                    >
+                      <svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+                        <rect x="7" y="7" width="10" height="11" rx="2" />
+                        <path d="M12 4V3H3v10h1" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article
+              class="card"
+              id="ammonia"
+              data-category="教育教学"
+              data-name="氨岛系统"
+            >
+              <button
+                class="thumb"
+                data-preview
+                aria-label="放大氨岛系统的界面截图"
+              >
+                <img
+                  src="assets/ammonia.webp"
+                  alt="氨岛系统 · 合成氨教学场景"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                />
+                <span class="zoom"
+                  ><svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+                    <path d="M7 3H3v4m10-4h4v4M3 13v4h4m10-4v4h-4" /></svg
+                ></span>
+              </button>
+              <div class="card-body">
+                <div class="metadata">
+                  <span class="color-dot"></span>教育教学<span
+                    class="rule"
+                  ></span
+                  >氨岛实验室
+                </div>
+                <h3>氨岛系统</h3>
+                <p class="description">
+                  在三维小岛上观察合成氨设备与管线，对照流程图理解各个环节。
+                </p>
+                <p class="credit">教学示例由抖音 zoe 老师创作，请勿转卖。</p>
+                <div class="card-bottom">
+                  <a
+                    class="demo-link"
+                    href="https://626274432-netizen.github.io/ammonia-island-lab/"
+                    target="_blank"
+                    rel="noopener"
+                    >打开演示
+                    <svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+                      <path d="M5 16 16 5M5 5h11v11" /></svg
+                  ></a>
+                  <div class="address">
+                    <a
+                      href="https://626274432-netizen.github.io/ammonia-island-lab/"
+                      target="_blank"
+                      rel="noopener"
+                      aria-label="氨岛系统完整网址"
+                      >https://626274432-netizen.github.io/ammonia-island-lab/</a
+                    >
+                    <button
+                      class="copy"
+                      type="button"
+                      aria-label="复制氨岛系统的网址"
+                      title="复制网址"
+                      hidden
+                    >
+                      <svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+                        <rect x="7" y="7" width="10" height="11" rx="2" />
+                        <path d="M12 4V3H3v10h1" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article
+              class="card"
+              id="classroom"
+              data-category="教育教学"
+              data-name="AI 教室"
+            >
+              <button
+                class="thumb"
+                data-preview
+                aria-label="放大AI 教室的界面截图"
+              >
+                <img
+                  src="assets/classroom.webp"
+                  alt="AI 教室 · 教师工作台的示例教室"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                />
+                <span class="zoom"
+                  ><svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+                    <path d="M7 3H3v4m10-4h4v4M3 13v4h4m10-4v4h-4" /></svg
+                ></span>
+              </button>
+              <div class="card-body">
+                <div class="metadata">
+                  <span class="color-dot"></span>教育教学<span
+                    class="rule"
+                  ></span
+                  >教师班主任工作台
+                </div>
+                <h3>AI 教室</h3>
+                <p class="description">
+                  打开示例班级，从座位图点名、记录考勤，查看课表和作业，体验教师的一天。
+                </p>
+                <p class="credit">教师班主任工作台原作者：赛博老爸。</p>
+                <div class="card-bottom">
+                  <a
+                    class="demo-link"
+                    href="https://626274432-netizen.github.io/workstation-teacher/"
+                    target="_blank"
+                    rel="noopener"
+                    >打开演示
+                    <svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+                      <path d="M5 16 16 5M5 5h11v11" /></svg
+                  ></a>
+                  <div class="address">
+                    <a
+                      href="https://626274432-netizen.github.io/workstation-teacher/"
+                      target="_blank"
+                      rel="noopener"
+                      aria-label="AI 教室完整网址"
+                      >https://626274432-netizen.github.io/workstation-teacher/</a
+                    >
+                    <button
+                      class="copy"
+                      type="button"
+                      aria-label="复制AI 教室的网址"
+                      title="复制网址"
+                      hidden
+                    >
+                      <svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+                        <rect x="7" y="7" width="10" height="11" rx="2" />
+                        <path d="M12 4V3H3v10h1" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article
+              class="card"
+              id="tvc"
+              data-category="影像创作"
+              data-name="观止 TVC"
+            >
+              <button
+                class="thumb"
+                data-preview
+                aria-label="放大观止 TVC的界面截图"
+              >
+                <img
+                  src="assets/tvc.webp"
+                  alt="观止 TVC · 观止云创的创作界面"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                />
+                <span class="zoom"
+                  ><svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+                    <path d="M7 3H3v4m10-4h4v4M3 13v4h4m10-4v4h-4" /></svg
+                ></span>
+              </button>
+              <div class="card-body">
+                <div class="metadata">
+                  <span class="color-dot"></span>影像创作<span
+                    class="rule"
+                  ></span
+                  >观止云创 TVC 制作中心
+                </div>
+                <h3>观止 TVC</h3>
+                <p class="description">
+                  选择视频时长和画幅，排版海报或预览样片，体验从创意设置到作品管理的流程。演示在浏览器内生成样片。
+                </p>
+                <div class="card-bottom">
+                  <a
+                    class="demo-link"
+                    href="https://626274432-netizen.github.io/guanzhi-tvc-demo/"
+                    target="_blank"
+                    rel="noopener"
+                    >打开演示
+                    <svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+                      <path d="M5 16 16 5M5 5h11v11" /></svg
+                  ></a>
+                  <div class="address">
+                    <a
+                      href="https://626274432-netizen.github.io/guanzhi-tvc-demo/"
+                      target="_blank"
+                      rel="noopener"
+                      aria-label="观止 TVC完整网址"
+                      >https://626274432-netizen.github.io/guanzhi-tvc-demo/</a
+                    >
+                    <button
+                      class="copy"
+                      type="button"
+                      aria-label="复制观止 TVC的网址"
+                      title="复制网址"
+                      hidden
+                    >
+                      <svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+                        <rect x="7" y="7" width="10" height="11" rx="2" />
+                        <path d="M12 4V3H3v10h1" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+          <p class="view-note">三维场景和多栏工作台在电脑大屏上更便于操作。</p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container">
+        <a class="brand" href="#top"
+          ><span class="mark" aria-hidden="true"
+            ><i></i><i></i><i></i><i></i></span
+          >宁夏AIGC</a
+        ><a class="to-top" href="#top">回到顶部 ↑</a>
+      </div>
+    </footer>
+    <dialog aria-labelledby="preview-name">
+      <div class="dialog-top">
+        <strong id="preview-name"></strong
+        ><button class="close" aria-label="关闭预览">
+          <svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+            <path d="m4 4 12 12M16 4 4 16" />
+          </svg>
+        </button>
+      </div>
+      <img id="large-image" alt="" /><a
+        id="large-link"
+        class="demo-link"
+        target="_blank"
+        rel="noopener"
+        >打开项目演示
+        <svg aria-hidden="true" class="icon" viewBox="0 0 20 20">
+          <path d="M5 16 16 5M5 5h11v11" /></svg
+      ></a>
+    </dialog>
+    <div class="sr-only" id="status" role="status"></div>
+    <div class="toast" hidden></div>
+  </body>
+</html>
